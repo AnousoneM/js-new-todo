@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo - JS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+    <button class="btn btn-secondary m-3" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample"
+        aria-controls="offcanvasExample">
+        <i class="bi bi-plus-square me-2"></i>Ajouter une note
+    </button>
+
+    <div id="notes" class="row justify-content-center">
+        <!-- ici les notes -->
+        <div class="note shadow rounded border border-dark m-3 p-3 col-3">
+            <button class="btn btn-danger btn-sm float-end" data-delete="button"><i class="bi bi-x" data-delete="icon"></i></button>
+            <p class="h4">Shopping</p>
+            <p>Acheter du pain</p>
+        </div>
+
+        <div class="note shadow rounded border borrder-dark m-3 p-3 col-3">
+            <p class="h4">Shopping</p>
+            <p>Acheter du pain</p>
+        </div>
+
+        <div class="note shadow rounded border borrder-dark m-3 p-3 col-3">
+            <p class="h4">Shopping</p>
+            <p>Acheter du pain</p>
+        </div>
+
+        <div class="note shadow rounded border borrder-dark m-3 p-3 col-3">
+            <p class="h4">Shopping</p>
+            <p>Acheter du pain</p>
+        </div>
+    </div>
+
+    <!-- OFF CANVAS ELEMENT -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <p class="offcanvas-title h5" id="offcanvasExampleLabel">Ajouter un mémo</p>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+
+            <label for="priorisation">Priorité</label>
+            <select class="form-select mb-3" aria-label="Default select example" id="priorisation" name="priorisation">
+                <option selected>Normal</option>
+                <option>Urgent</option>
+            </select>
+
+            <label for="priorisation">Catégorie</label>
+            <select class="form-select mb-3" aria-label="Default select example" id="categorie" name="categorie">
+                <option selected>Shopping</option>
+                <option>Perso</option>
+                <option>Autres</option>
+            </select>
+
+            <label for="floatingTextarea">Notes</label>
+            <textarea class="form-control mb-3" placeholder="Acheter du pain, ..." id="commentaire"></textarea>
+
+            <button class="btn btn-outline-secondary" id="btnAjouter">Ajouter</button>
+
+        </div>
+    </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+        <script src="assets/script/script.js"></script>
+</body>
+
+</html>
